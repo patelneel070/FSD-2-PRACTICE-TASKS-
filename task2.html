@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const sub =
+        {
+        "FSD": [
+        {
+        "Topic": "HTML",
+        "course": "Beginer",
+        "content": ["tags", "table", "form"],
+        },
+        {
+        "Topic": "CSS",
+        "course": "Beginer",
+        "content": ["tags", "table", "form"]
+        }
+        ]};
+        for (let i in sub.FSD)
+        {
+            for( let j in sub.FSD[i])
+            {
+                console.log(sub.FSD[i][j])
+            }
+        }
+    </script>
+</body>
+</html>
